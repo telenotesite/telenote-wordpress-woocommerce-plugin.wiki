@@ -11,10 +11,10 @@
 8) Add new project:
    - specify project name (human readable name for your website/service clients) for example "My Awesome Project";
    - specify project alias (used for interactions between Telenote service and plugin - no more 16 characters) for example "project1";
-   - specify bot username (no indicate @ symbol please, [from point 3.3]) - for example "MyAwesomeTelegramBot";
-   - specify bot API Token ([from point 3.3]);
+   - specify bot username (no indicate @ symbol please, [from points 4,5]) - for example "MyAwesomeTelegramBot";
+   - specify bot API Token ([from points 4,5]);
 9) Install and activate wordpress plugin;
 10) Specify Telenote account settings:
-   - Telenote API Token;
-   - Telenote project alias;
+   - Telenote API Token ([from points 1,2]);
+   - Telenote project alias ([from point 8]);
 11) Now you are ready!
