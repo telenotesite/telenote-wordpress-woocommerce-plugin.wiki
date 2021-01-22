@@ -1,8 +1,8 @@
 1) Register on the https://www.telenote.site
 2) Save the following important information:
-   - remember you api token;
-3) Register on telegram - visit https://www.telegram.org
-4) Register your own telegram bot - https://core.telegram.org/bots#creating-a-new-bot
+   - remember you API Token;
+3) Register on Telegram - visit https://www.telegram.org
+4) Register your own Telegram bot - https://core.telegram.org/bots#creating-a-new-bot
 5) Save the following important information:
    - remember bot username;
    - remember bot api token;
